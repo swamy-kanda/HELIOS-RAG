@@ -1,0 +1,26 @@
+# Python virtual environment & caches
+rag_env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime logs & OS files
+*.log
+llama-server.log
+.DS_Store
+
+# Large model weights (if any are added later)
+models/*.gguf
+models/*.bin
+models/*.safetensors
+*.gguf
+
+# Secrets / local Streamlit overrides
+.env
+.streamlit/secrets.toml
+
+# Local agent symlinks & compiled binaries
+.agents/
+*.out
