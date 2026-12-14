@@ -76,7 +76,7 @@ python3 -m venv rag_env
 
 source rag_env/bin/activate
 
-pip install streamlit langchain langchain-community langchain-huggingface sentence-transformers faiss-cpu ollama pypdf
+pip intall -r requirements.txt
 
 
 3. Install Ollama & Pull Supported Models
